@@ -1,0 +1,117 @@
+name: Release Plugins
+
+# Builds CastDeck plugin binaries from the main source repo and publishes them
+# as release assets here. This repo hosts ONLY plugin distribution: the catalog
+# (index.json) and the built .tar.gz packages. Plugin source lives in
+# lemonevo/CastDeck under cmd/plugins and internal/.
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version label (e.g. 0.1.0)"
+        required: true
+        default: "0.1.0"
+      source_ref:
+        description: "Main repo git ref to build from"
+        required: false
+        default: "main"
+
+permissions:
+  contents: write
+
+jobs:
+  build-plugins:
+    runs-on: macos-latest
+    steps:
+      - name: Check out plugin dist repo
+        uses: actions/checkout@v4
+
+      - name: Resolve version and source ref
+        id: ver
+        env:
+          INPUT_VERSION: ${{ github.event.inputs.version }}
+          INPUT_REF: ${{ github.event.inputs.source_ref }}
+          REF_NAME: ${{ github.ref_name }}
+          REF_TYPE: ${{ github.ref_type }}
+        run: |
+          if [ -n "${INPUT_VERSION:-}" ]; then
+            VERSION="${INPUT_VERSION}"
+          elif [[ "${REF_NAME}" == v* ]]; then
+            VERSION="${REF_NAME#v}"
+          else
+            VERSION="0.0.0"
+          fi
+          if [ -n "${INPUT_REF:-}" ]; then
+            SRC_REF="${INPUT_REF}"
+          elif [ "${REF_TYPE}" = "tag" ]; then
+            SRC_REF="main"
+          else
+            SRC_REF="main"
+          fi
+          if [ "${REF_TYPE}" = "tag" ]; then
+            TAG="${REF_NAME}"
+          else
+            TAG="v${VERSION}"
+          fi
+          echo "version=${VERSION}" >> "$GITHUB_OUTPUT"
+          echo "tag=${TAG}" >> "$GITHUB_OUTPUT"
+          echo "src_ref=${SRC_REF}" >> "$GITHUB_OUTPUT"
+          echo "Resolved version=${VERSION} tag=${TAG} src_ref=${SRC_REF}"
+
+      - name: Check out main source repo
+        uses: actions/checkout@v4
+        with:
+          repository: lemonevo/CastDeck
+          ref: ${{ steps.ver.outputs.src_ref }}
+          path: .castdeck-src
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: .castdeck-src/go.mod
+
+      - name: Build and install UxPlay (for AirPlay helper bundle)
+        run: bash .castdeck-src/scripts/ci_build_uxplay.sh /opt/homebrew
+
+      - name: Build plugin archives and catalog
+        env:
+          RELEASE_TAG: ${{ steps.ver.outputs.tag }}
+          PLUGIN_REPO: lemonevo/CastDeck-plugins
+        run: bash .castdeck-src/scripts/build_plugins.sh "$PWD/dist/plugins"
+
+      - name: Collect archives and checksums
+        id: assets
+        run: |
+          set -e
+          shasum -a 256 dist/plugins/*.tar.gz > dist/plugins/SHA256SUMS.txt
+          echo "Built $(ls dist/plugins/*.tar.gz | wc -l | tr -d ' ') plugin archives"
+
+      - name: Publish plugin release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.ver.outputs.tag }}
+          name: CastDeck Plugins ${{ steps.ver.outputs.version }}
+          files: |
+            dist/plugins/*.tar.gz
+            dist/plugins/SHA256SUMS.txt
+          fail_on_unmatched_files: true
+          draft: false
+          prerelease: false
+
+      - name: Commit updated index.json back to this repo
+        run: |
+          set -e
+          cp dist/plugins/index.json index.json
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add index.json
+          if git diff --staged --quiet; then
+            echo "index.json unchanged"
+          else
+            git commit -m "Update plugin catalog for ${{ steps.ver.outputs.tag }}"
+            git push
+          fi
