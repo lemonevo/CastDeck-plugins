@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T06:14:29Z",
+  "updated_at": "2026-12-04T22:36:38Z",
   "plugins": [
     {
       "id": "bilibili",
       "type": "protocol",
       "title": "哔哩哔哩投屏（Bilibili 投屏）",
-      "version": "v0.0.5",
+      "version": "v1.0.0",
       "platform": "darwin,win32,linux",
       "author": "lemonevo",
       "desc": "B 站弹幕投屏扩展协议（独立插件，支持弹幕、倍速与 1080P）",
@@ -14,34 +14,34 @@
       "supports_parallel": true,
       "assets": {
         "darwin/arm64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-bilibili-darwin-arm64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-bilibili-darwin-arm64.tar.gz",
           "binary": "castdeck-plugin-bilibili",
-          "sha256": "116fe80ddb1129f56bce51e73c3786ac74d074a260a7f61f57476f6edbeeebba",
-          "size": 2480367
+          "sha256": "4caac8f96409a61651e3b3aa32e38d5b13f261a0266eeaba9c4b73f1ec26db8c",
+          "size": 2481698
         },
         "darwin/amd64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-bilibili-darwin-amd64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-bilibili-darwin-amd64.tar.gz",
           "binary": "castdeck-plugin-bilibili",
-          "sha256": "f3c27a37980fdaaf61ed390cbd246f82bad12ad37e5044c261e58b0390e37a58",
-          "size": 2652006
+          "sha256": "8cca60c50982dd596350f529ef8f8e33657e46fe061a258b91b5044a0fb6c1a3",
+          "size": 2652739
         },
         "windows/amd64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-bilibili-windows-amd64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-bilibili-windows-amd64.tar.gz",
           "binary": "castdeck-plugin-bilibili.exe",
-          "sha256": "618931c03349f12716a60233cade8e5f9061920a5f51f5c32eddcc75af855079",
-          "size": 2666824
+          "sha256": "70b405294b872ffd81799e4c3262f6d80c3a34033dde2cc6b46e0f460a66e88c",
+          "size": 2667670
         },
         "linux/amd64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-bilibili-linux-amd64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-bilibili-linux-amd64.tar.gz",
           "binary": "castdeck-plugin-bilibili",
-          "sha256": "4882cbf7e44eac1a8ce51d735692fddbd24137c388610db6d41ffe0d2b3c4d7e",
-          "size": 2608041
+          "sha256": "e31f9e8951f8f53b306adb27deb8562d931464002cf45d7a3b9b84465dbb6a4c",
+          "size": 2609094
         },
         "linux/arm64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-bilibili-linux-arm64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-bilibili-linux-arm64.tar.gz",
           "binary": "castdeck-plugin-bilibili",
-          "sha256": "a5ebc5937f907e511580ff9505e7dd00f869774679d28ce60d6b73c9a8777b1a",
-          "size": 2389206
+          "sha256": "a8b6efefc3150a175cbbbb676edba1c7e6ba8ec9a81d66d569e97c053fd70fde",
+          "size": 2390364
         }
       }
     },
@@ -49,7 +49,7 @@
       "id": "airplay",
       "type": "protocol",
       "title": "AirPlay 投屏（镜像与视频）",
-      "version": "v0.0.5",
+      "version": "v1.0.0",
       "platform": "darwin,win32,linux",
       "author": "lemonevo",
       "desc": "AirPlay 隔空播放扩展协议（独立插件，内置 UxPlay 辅助组件，卸载后完全释放空间）",
@@ -57,34 +57,34 @@
       "supports_parallel": true,
       "assets": {
         "darwin/arm64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-airplay-darwin-arm64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-airplay-darwin-arm64.tar.gz",
           "binary": "castdeck-plugin-airplay",
-          "sha256": "1e2d7e736137c27849cbd53244354f6bf5431dded2e5b5a1f27fbb90664beb3c",
-          "size": 3632446
+          "sha256": "d26a60ccf279f4116fff950e5b819efefca412925146ba3e9b6467b656b43776",
+          "size": 3633855
         },
         "darwin/amd64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-airplay-darwin-amd64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-airplay-darwin-amd64.tar.gz",
           "binary": "castdeck-plugin-airplay",
-          "sha256": "64b6a837bb24a09c712f7c62fc1f3ee5f57be31ed629ec39ed48195faabed719",
-          "size": 1283131
+          "sha256": "e4e41ccf0c3cf9df0c6402039ed311e78bd75b16fbf491dfb9495e2f2201d13e",
+          "size": 1284902
         },
         "windows/amd64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-airplay-windows-amd64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-airplay-windows-amd64.tar.gz",
           "binary": "castdeck-plugin-airplay.exe",
-          "sha256": "1e49d8423fa0396f14fb8d79f200ad5107af008f614989fefc6f39551962bc70",
-          "size": 1306741
+          "sha256": "e51ea141f2937fc9b44dedf9f49877a01b3acf34b9b251038aa06cb74a4c92bd",
+          "size": 1308188
         },
         "linux/amd64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-airplay-linux-amd64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-airplay-linux-amd64.tar.gz",
           "binary": "castdeck-plugin-airplay",
-          "sha256": "dfd11be681ba7ebf4f6e17960188fafe36ab23be2ebe258240a8b7385e44c544",
-          "size": 1258508
+          "sha256": "a6f7b83c6ed90cd1b56152cf4356e3f0b17788be5081d0818c204ec2621219d6",
+          "size": 1259986
         },
         "linux/arm64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-airplay-linux-arm64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-airplay-linux-arm64.tar.gz",
           "binary": "castdeck-plugin-airplay",
-          "sha256": "b533e87780a514fcc565dc9ad6f2db17d15cd7d11a3b66026bd70d62d70978f3",
-          "size": 1163592
+          "sha256": "a48a1fe349eb5f56c10fc55f88b1d2768b6661f2bfc149de0592354353c07e16",
+          "size": 1165335
         }
       }
     },
@@ -92,23 +92,23 @@
       "id": "iina",
       "type": "renderer",
       "title": "IINA 播放器（IINA Renderer）",
-      "version": "v0.33",
+      "version": "v1.0.0",
       "platform": "darwin",
       "author": "lemonevo",
       "desc": "用 IINA 播放。IINA 基于 mpv，体验与内置 MPV 渲染器相近。",
       "desc_en": "Use IINA on macOS as the external player renderer.",
       "assets": {
         "darwin/arm64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-iina-darwin-arm64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-iina-darwin-arm64.tar.gz",
           "binary": "castdeck-plugin-iina",
-          "sha256": "9b9f12423f2e50b21a54184ffe04f76c0fa31aa9b2ed9316569ea3de7d6abb76",
-          "size": 1495541
+          "sha256": "519ca87a65a4afcca8d10edaed42af0930c00b22c20e26b653bc17219f95dc0f",
+          "size": 1498414
         },
         "darwin/amd64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-iina-darwin-amd64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-iina-darwin-amd64.tar.gz",
           "binary": "castdeck-plugin-iina",
-          "sha256": "46acae73cd96c4cc420b687c0c58829c5745b95137483c54d2de20fc08424345",
-          "size": 1581118
+          "sha256": "6bfdf586e08aa21ea7678f545954a22d7d6f3e2198d3d25d0cee276b77f5ff90",
+          "size": 1582964
         }
       }
     },
@@ -116,17 +116,17 @@
       "id": "potplayer",
       "type": "renderer",
       "title": "PotPlayer 播放器（PotPlayer Renderer）",
-      "version": "v0.4",
+      "version": "v1.0.0",
       "platform": "win32",
       "author": "lemonevo",
       "desc": "用 PotPlayer 播放视频，适用于 Windows 平台。",
       "desc_en": "Use PotPlayer on Windows as the external player renderer.",
       "assets": {
         "windows/amd64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-potplayer-windows-amd64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-potplayer-windows-amd64.tar.gz",
           "binary": "castdeck-plugin-potplayer.exe",
-          "sha256": "e2e56b7a74c8f4768bea6a7e2e7d7ab1a7f82511b59eaf4851f5f79a6d32dc9f",
-          "size": 1575383
+          "sha256": "3da586887f0722ab9aad6421fe3771dcfba0ee0506746b579780780b18a9ac83",
+          "size": 1576584
         }
       }
     },
@@ -134,41 +134,41 @@
       "id": "live",
       "type": "renderer",
       "title": "直播播放器（Live Renderer）",
-      "version": "v0.3",
+      "version": "v1.0.0",
       "platform": "win32,darwin,linux",
       "author": "lemonevo",
       "desc": "基于 MPV 的直播流渲染器，适合观看电视直播。",
       "desc_en": "MPV-based live streaming renderer for IPTV and live channels.",
       "assets": {
         "darwin/arm64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-live-darwin-arm64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-live-darwin-arm64.tar.gz",
           "binary": "castdeck-plugin-live",
-          "sha256": "54243b196de6b8998b4f876d63cf40691110280f2a814feac9184894ee660047",
-          "size": 1488310
+          "sha256": "4cd4e1c12140f97a4f4e6787d981e6f7bbc1cb67e51d91aa4f22dc9651992dac",
+          "size": 1489959
         },
         "darwin/amd64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-live-darwin-amd64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-live-darwin-amd64.tar.gz",
           "binary": "castdeck-plugin-live",
-          "sha256": "f596fd3231dc1abb56ca9b1924511c4d8124d592ef23aaecaded45e4afcdd8a1",
-          "size": 1576850
+          "sha256": "1c3e68412650c17108704e0d32228575be9716f8b6d7d3ab6a94a8b8bdf7210a",
+          "size": 1577102
         },
         "windows/amd64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-live-windows-amd64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-live-windows-amd64.tar.gz",
           "binary": "castdeck-plugin-live.exe",
-          "sha256": "60beea8dc51d3fcc976a4d1b16ca13dd08ab9828b61665bb78e67da40e4dbd28",
-          "size": 1629063
+          "sha256": "a19da3e09973b62b88d41673bdea3311d5528d66d4ee545ee567a005f0a7a5f7",
+          "size": 1630638
         },
         "linux/amd64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-live-linux-amd64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-live-linux-amd64.tar.gz",
           "binary": "castdeck-plugin-live",
-          "sha256": "be04e13f02f09fa7a9d098acf3bdc4e60d919e6ad695772a49220e9781d9f6a2",
-          "size": 1550968
+          "sha256": "58cd0e87190119fbd382e70ba2505c2f505991e1aaf653a9c7a2119b84704a05",
+          "size": 1552179
         },
         "linux/arm64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-live-linux-arm64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-live-linux-arm64.tar.gz",
           "binary": "castdeck-plugin-live",
-          "sha256": "db00984a61714c2c191641350101e605d7183dc7c11ffd8d62de77e7d09590f7",
-          "size": 1437983
+          "sha256": "5f635543dc158816ebbf7bf7e76517fd8b39f5b1184a281fff8df655e7561b14",
+          "size": 1439701
         }
       }
     },
@@ -176,41 +176,41 @@
       "id": "web",
       "type": "renderer",
       "title": "网页播放器（Web Renderer）",
-      "version": "v0.2",
+      "version": "v1.0.0",
       "platform": "darwin,linux,win32",
       "author": "lemonevo",
       "desc": "用网页浏览器作为 DLNA 播放端，可下载媒体文件或播放 m3u8 链接。",
       "desc_en": "Browser-based DLNA playback and m3u8 stream viewer.",
       "assets": {
         "darwin/arm64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-web-darwin-arm64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-web-darwin-arm64.tar.gz",
           "binary": "castdeck-plugin-web",
-          "sha256": "6db486267d4a576caef6881e22ad979e31d5837246bc314d7fce9081dbfd6d5e",
-          "size": 1465512
+          "sha256": "b18cb78dd6169aeb8f8179f8cc5a5b66a79077170bc24404f6ef2a99df89b78c",
+          "size": 1467482
         },
         "darwin/amd64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-web-darwin-amd64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-web-darwin-amd64.tar.gz",
           "binary": "castdeck-plugin-web",
-          "sha256": "7e2131807c647b83cfdc32aff4d2ae4790fd1586dd07fe7218547e5979e8b422",
-          "size": 1550562
+          "sha256": "8de822692fb3a8019951ad23169dbf11ab3bea17c336b821aee733f98e729742",
+          "size": 1551666
         },
         "windows/amd64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-web-windows-amd64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-web-windows-amd64.tar.gz",
           "binary": "castdeck-plugin-web.exe",
-          "sha256": "654f94eef7568fe3999a0c234d016247385ac482dca311480e4fb9097b77072b",
-          "size": 1575855
+          "sha256": "6b908e0d0397561f8bb4c8e03d8a7cce0b0b3969f62ae43815f25cdb8e59ac26",
+          "size": 1577037
         },
         "linux/amd64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-web-linux-amd64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-web-linux-amd64.tar.gz",
           "binary": "castdeck-plugin-web",
-          "sha256": "3c80f07688398a9e08e1a250595de7383aad534af7351e066796ee0a0e7d4bbd",
-          "size": 1520823
+          "sha256": "88843e30812affd535b4a3f728644f89b002b08c52c90882db999e8d1431bd43",
+          "size": 1522356
         },
         "linux/arm64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-web-linux-arm64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-web-linux-arm64.tar.gz",
           "binary": "castdeck-plugin-web",
-          "sha256": "4af6d2408d2e51f51293623ecc329176a255696b7fa67baf8ddc0b32f1b50e24",
-          "size": 1409213
+          "sha256": "d61f5995813f1106b92be328c8bf06ebd0e2542d1c79dbdd4609cba0d953abaa",
+          "size": 1410394
         }
       }
     },
@@ -218,23 +218,23 @@
       "id": "pifm",
       "type": "renderer",
       "title": "树莓派 FM 发射（PIFMRDS Renderer）",
-      "version": "v0.2",
+      "version": "v1.0.0",
       "platform": "linux",
       "author": "lemonevo",
       "desc": "树莓派 FM 音频发射渲染器，仅支持 Linux。",
       "desc_en": "Raspberry Pi FM radio transmitter renderer (Linux only).",
       "assets": {
         "linux/amd64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-pifm-linux-amd64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-pifm-linux-amd64.tar.gz",
           "binary": "castdeck-plugin-pifm",
-          "sha256": "5435675f37d0d9a4a5d0cfb34017ab3eb625e869f1c1324bdb12a5b0c258d9e9",
-          "size": 1527212
+          "sha256": "ecbd370c4d147158fbc7d8cace5eca0a7f6e5b39e82d4e49c82d83d5431d5e44",
+          "size": 1528053
         },
         "linux/arm64": {
-          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v0.0.5/castdeck-plugin-pifm-linux-arm64.tar.gz",
+          "url": "https://github.com/lemonevo/CastDeck-plugins/releases/download/v1.0.0/castdeck-plugin-pifm-linux-arm64.tar.gz",
           "binary": "castdeck-plugin-pifm",
-          "sha256": "a2bdadefbd8e62aadc2f610ed9fb9b4b2634796de412c3fe10f7c913c15dbd68",
-          "size": 1415293
+          "sha256": "b10fe66b65ba4fe86b2b8d0ed59673217ad3203f7956e8e4e47d6177acff6ac6",
+          "size": 1416084
         }
       }
     }
